@@ -1,0 +1,5 @@
+"section","baseline","scenario","year","measure","age_group","sex","estimate","lower","upper"
+"child_ame","historical","raw_count","2020","remove_one_nsons","65+","All","-0.22720171717876778","-2.0545793655685785","1.3754148030042614"
+"child_ame","historical","raw_count","2020","remove_one_ndaughters","65+","All","-2.1052633629554407","-3.8746384416287527","-0.62388531818134008"
+"child_ame","historical","log_count","2020","remove_one_nsons","65+","All","-0.48471921061062595","-2.9286200076531421","1.6425426755195098"
+"child_ame","historical","log_count","2020","remove_one_ndaughters","65+","All","-3.4910079758903043","-5.5991667518070454","-1.6428422800759752"

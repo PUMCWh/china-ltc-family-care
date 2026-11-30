@@ -1,0 +1,41 @@
+# Paths to authorised local inputs. Do not place participant data in this repository.
+private_work_dir: ""
+lunar_calendar: ""
+kin_schedule: "data/public/kin.csv"
+spouse_schedule: "data/public/spouse.csv"
+population: "data/public/population.csv"
+n_boot: 1000
+seed: 20260909
+workers: 4
+kin_single_age: ""
+wpp_population: {Male: "", Female: ""}
+wpp_fertility: ""
+wpp_survival:
+  Male: ["", ""]
+  Female: ["", ""]
+census_marital: ""
+harmonized_children: ""
+wpp_bounds: {Male: "", Female: ""}
+python: "python"
+education_population: ""
+demographics:
+  '2011': ""
+  '2013': ""
+  '2015': ""
+  '2018': ""
+  '2020': ""
+  '2021': ""
+  '2022': ""
+  '2023': ""
+class:
+  '2014': ""
+  '2016': ""
+  '2018': ""
+  '2020': ""
+  '2023': ""
+clhls:
+  '2008': ""
+  '2011': ""
+  '2014': ""
+  '2018': ""
+  '2021': ""

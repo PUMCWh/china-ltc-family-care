@@ -1,0 +1,7 @@
+"section","baseline","scenario","year","measure","age_group","sex","estimate","lower","upper"
+"planning","main_2020","kin-proportional","2050","restore_rate","65+","All","10.508288393817219","8.233270495788755","13.304439748574849"
+"planning","main_2020","kin-proportional","2050","restore_number","65+","All","14.191509970107319","11.414056124384029","17.353052489435029"
+"planning","main_2020","survey-estimated","2050","restore_rate","65+","All","0","0","0.26545177837393297"
+"planning","main_2020","survey-estimated","2050","restore_number","65+","All","3.0550570057952013","1.8197935811347314","4.5889384858132507"
+"planning","main_2020","maintained","2050","restore_rate","65+","All","0","0","0"
+"planning","main_2020","maintained","2050","restore_number","65+","All","2.5126389067081494","1.5348414513679844","3.7396308611634508"
